@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commentator Settings</title>
+    <link rel="stylesheet" href="../styles/popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="../assets/icon48.png" alt="Logo" class="logo">
+            <h1>Commentator</h1>
+        </header>
+
+        <div class="content">
+            <div class="card">
+                <label for="language">Commentary Language</label>
+                <select id="language">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                    <option value="ta">Tamil</option>
+                    <option value="te">Telugu</option>
+                    <option value="kn">Kannada</option>
+                </select>
+            </div>
+
+            <div class="card">
+                <label for="speed">Voice Speed</label>
+                <input type="range" id="speed" min="0.5" max="2.0" step="0.1" value="1.0">
+            </div>
+
+            <div class="toggle-group">
+                <span>Enable Audio</span>
+                <label class="switch">
+                    <input type="checkbox" id="enable-audio" checked>
+                    <span class="slider round"></span>
+                </label>
+            </div>
+            
+            <button id="status-btn" class="btn pulse">Connecting to Backend...</button>
+        </div>
+    </div>
+    <script src="../scripts/popup.js"></script>
+</body>
+</html>

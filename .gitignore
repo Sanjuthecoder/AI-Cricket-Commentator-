@@ -1,0 +1,11 @@
+/spring-backend/target/
+/spring-backend/.env
+/extension/assets/*.png
+node_modules/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+*.log
+docs/

@@ -1,0 +1,24 @@
+#commentator-overlay {
+    position: fixed;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-family: sans-serif;
+    z-index: 999999;
+    border: 2px solid #ff3b3b;
+    box-shadow: 0 0 20px rgba(255, 59, 59, 0.4);
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    pointer-events: none;
+    text-align: center;
+    max-width: 80%;
+}
+
+#commentator-overlay.visible {
+    opacity: 1;
+}

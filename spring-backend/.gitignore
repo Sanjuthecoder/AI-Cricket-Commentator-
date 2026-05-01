@@ -1,0 +1,20 @@
+# Spring Boot
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Environment Variables
+.env
+.env.local
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store

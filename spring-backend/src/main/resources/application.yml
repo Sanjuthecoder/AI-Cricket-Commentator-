@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: commentator-backend
+  data:
+    mongodb:
+      uri: ${MONGODB_URI}
+  ai:
+    google:
+      genai:
+        api-key: ${GEMINI_API_KEY}
+        project-id: ${GOOGLE_PROJECT_ID:default-project}
+        chat:
+          options:
+            model: gemini-2.5-flash
+
+elevenlabs:
+  api-key: ${ELEVENLABS_API_KEY}
+  voice-id: "21m00Tcm4TlvDq8ikWAM" # Sports narrator voice
+
+server:
+  port: 8080
+  cors:
+    allowed-origins: "*" # Adjust for production
